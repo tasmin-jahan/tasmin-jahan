@@ -25,8 +25,8 @@
 
 <!--STATS-IMG:START-->
 <div align="center">
-  <img src="assets/stats.svg?v=1797285319" alt="GitHub stats" height="165" />
-  <img src="assets/top-langs.svg?v=1797285319" alt="Top languages" height="165" />
+  <img src="assets/stats.svg?v=1797382388" alt="GitHub stats" height="165" />
+  <img src="assets/top-langs.svg?v=1797382388" alt="Top languages" height="165" />
 </div>
 <!--STATS-IMG:END-->
 
